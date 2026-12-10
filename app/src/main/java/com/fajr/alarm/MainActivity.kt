@@ -91,7 +91,7 @@ class MainActivity : AppCompatActivity() {
 
     private fun refresh() {
         val on = Scheduler.isOn(this)
-        time.text = if (on) SimpleDateFormat("hh:mm a", Locale("bn")).format(Date(Scheduler.next(this))) else "--:--"
+        time.text = if (on) SimpleDateFormat("hh:mm a", Locale("bn")).format(Date(Scheduler.nextFajr(this))) else "--:--"
         sub.text = when {
             !on -> "অ্যালার্ম বন্ধ আছে"
             Scheduler.hasLoc(this) -> "আপনার লোকেশন অনুযায়ী"
