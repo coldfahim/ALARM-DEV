@@ -10,7 +10,7 @@ import android.widget.TextView
 
 object Cfg {
     // ডেভেলপাররা: নিচের লিংকে আপনার GitHub repo-র ঠিকানা বসান
-    const val GITHUB = "https://github.com/YOUR_USERNAME/fajr-alarm"
+    const val GITHUB = "https://github.com/coldfahim/fajr-alarm"
     fun p(c: Context) = c.getSharedPreferences("p", 0)
 }
 
